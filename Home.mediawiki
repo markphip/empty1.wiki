@@ -1,7 +1,7 @@
 = Types of notes =
 
 This is where we keep most of the information about the collection, written in a way that researchers will understand. Notes include:
-* [Abstract](https://github.com/smith-special-collections/sc-documentation/wiki/Abstract)- A brief summary of the collection. The abstract is typically the first line of the biographical/historical note and the first line of the scope and content note.
+* [https://github.com/smith-special-collections/sc-documentation/wiki/Abstract Abstract]- A brief summary of the collection. The abstract is typically the first line of the biographical/historical note and the first line of the scope and content note.
 * [Appraisal note](https://github.com/smith-special-collections/sc-documentation/wiki/Separations-procedure)- Did we remove any materials while processing the collection?
 * [Arrangement note](https://github.com/smith-special-collections/sc-documentation/wiki/Arrangement-notes)- How is the collection organized? This note is not required for every collection and may be deemed unnecessary.
 * [Biographical/historical note](https://github.com/smith-special-collections/sc-documentation/wiki/Biographical-or-historical-notes)- Who is the person/organization that this collection is about? What is the historical context? 
